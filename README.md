@@ -2,8 +2,9 @@
 
 ## How to Run
 Navigate to the source directory and run the application using the .NET CLI:
-\`\`\`bash
+\`\`\` bash
 cd src && dotnet run
+
 \`\`\`
 *(The API will start at `http://localhost:5000`)*
 
@@ -16,16 +17,19 @@ You can test the endpoints using your terminal (cURL) or Postman.
 ### Option 1: Via Terminal (cURL)
 
 **1. Create a Profile (POST)**
-\`\`\`bash
+\`\`\` bash
 curl -X POST http://localhost:5000/profiles \
 -H "Content-Type: application/json" \
 -d '{"name": "Fatih Altunel", "headline": "Software Engineer", "skills": ["C#", ".NET", "AI"]}'
+
 \`\`\`
+
 *(This will return a 201 Created response containing the generated short `id`)*
 
 **2. Retrieve the Profile (GET)**
-\`\`\`bash
+\`\`\` bash
 curl http://localhost:5000/profiles/{generated-id}
+
 \`\`\`
 
 ### Option 2: Via Postman
@@ -33,12 +37,13 @@ curl http://localhost:5000/profiles/{generated-id}
 **1. Create a Profile (POST)**
 - **URL:** `http://localhost:5000/profiles`
 - **Body (raw JSON):**
-  \`\`\`json
+  \`\`\` json
   {
     "name": "Fatih Altunel",
     "headline": "Software Engineer",
     "skills": ["C#", ".NET", "AI"]
   }
+  
   \`\`\`
 
 **2. Retrieve the Profile (GET)**
